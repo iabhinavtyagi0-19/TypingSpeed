@@ -1,0 +1,2 @@
+# TypingSpeed
+Created with CodeSandbox
